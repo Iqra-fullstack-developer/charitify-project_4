@@ -200,8 +200,80 @@ body{
 .read-more:hover{
   color: #f8b864;
 }
+.back-img::before{
+  /* content: "";
+  background-color: #f8b864;
+  padding: 20em;
+  border-radius: 50%;
+  position: absolute;
+  top: -350px;
+  left: -150px; */
+  
 
+
+  background-color: #f8b864;
+  content: '';
+  height: 800px;
+  width: 800px;
+  position: absolute;
+  top: -400px;
+  left: -350px;
+  border-radius: 100%;
+  opacity: 0.2;
+  /* z-index: -1; */
+}
+.back-img::after{
+  background-color: #f8b864;
+  content: '';
+  width: 50%;
+  height: 680px;
+  position: absolute;
+  top: 330px;
+  right: -150px;
+  border-radius: 100%;
+  transform: skew(5deg, 10deg);
+  opacity: 0.3;
+  /* z-index: -1; */
+}
 /* next  */
+.circle::before {
+    background-color: #f8b864;
+    content: '';
+    height: 500px;
+    width: 990px;
+    position: absolute;
+    /* top: -800px; */
+    left: -350px;
+    border-radius: 100%;
+    opacity: 0.2;
+    /* z-index: -1; */
+}
+.shape::after {
+    /* background-color: #f8b864;
+    content: '';
+    width: 50%;
+    height: 680px;
+    position: absolute;
+    top: 330px;
+    right: -150px;
+    border-radius: 100%;
+    transform: skew(316deg, 147deg);
+    opacity: 0.3; */
+    /* z-index: -1; */
+    background-color: #f8b864;
+    content: '';
+    width: 550px;
+    height: 550px;
+    position: absolute;
+    /* top: -10px; */
+    /* left: -900px; */
+    border-radius: 100%;
+    transform: skew(218deg, 182deg);
+    opacity: 0.3;
+    /* z-index: -5; */
+    right: -180px;
+    bottom: -3300px;
+}
 
 /* progress container */
 .progress-wrap {
